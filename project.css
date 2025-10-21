@@ -1,0 +1,92 @@
+* {
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+#navbar {
+   
+    display: flex;
+    gap: 500px;
+    align-items: center;
+    height: 60px;
+    box-shadow: 2px 2px 2px gray;
+    padding: 0 50px;
+}
+#navbar ul {
+    display: flex;
+    gap: 30px;
+    list-style-type: none;
+}
+#navbar ul li a {
+    text-decoration: none;
+    color: green;
+}
+#navbar .logo h3 span {
+    color: orangered;
+}
+
+#search {
+    margin-top: 50px;
+    margin-left: 25%;
+    text-align: center;
+    padding: 10px;
+    background-color: bisque;
+    width: 50rem;
+    font-size: 1.3rem;
+    box-shadow: 2px 3px 5px;
+    border-radius: 10px #000;
+}
+
+#search span {
+    color: green;
+}
+
+#cocktail-search {
+    width: 40rem;
+    padding: 5px;
+    border: 2px solid black;
+}
+
+#abc {
+    margin-top: 70px;
+    height: 330px;
+    width: 220px;
+    position: relative;
+    background-color: white;
+    padding: 10px;
+    border-radius: 4px;
+    box-shadow:6px 6px 6px #000;
+    margin-left: 70px;
+   
+}
+
+#per{
+    position: absolute;
+    top: 10px;
+    left: 150px;
+    background-color: aquamarine;
+    color: gold;
+}
+
+img {
+    height: 200px;
+    width: 200px;
+}
+
+#tail {
+
+   text-align: center;
+   color: green;
+   margin-top: 50px;
+   font-size: 20px;
+   text-decoration: solid;
+}
+
+#abc span {
+    color: yellow;
+}
+
+#flex {
+    display: flex;
+    flex-direction: row;
+}
